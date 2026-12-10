@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T05:40:02.435Z",
+  "generated_at": "2026-12-10T06:40:38.008Z",
   "version": "v1.0.0",
   "total_sources": 102,
   "monitored_sources": 87,
   "by_status": {
-    "active": 65,
-    "stale": 4,
+    "active": 67,
+    "stale": 2,
     "dead": 7,
     "blocked": 11,
     "error": 0,
@@ -20,7 +20,7 @@
   "snapshots": [
     {
       "source_id": "tg-mthilyatunnisa",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.570Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -33,23 +33,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=5980, last_post=2026-12-07T22:05:57.000Z)"
+          "details": "Parsed metrics from public HTML (subs=5980, last_post=2026-12-10T01:45:57.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T22:05:57.000Z"
+          "details": "Last post detected at 2026-12-10T01:45:57.000Z"
         }
       ],
       "metrics": {
         "subscribers": 5980,
-        "last_post_at": "2026-12-07T22:05:57.000Z",
-        "last_post_age_hours": 7.4
+        "last_post_at": "2026-12-10T01:45:57.000Z",
+        "last_post_age_hours": 4.8
       }
     },
     {
       "source_id": "tg-kajianustadzafifi",
-      "last_checked_at": "2026-12-08T05:31:58.703Z",
+      "last_checked_at": "2026-12-10T06:32:34.320Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -62,23 +62,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=2050, last_post=2026-12-08T05:15:51.000Z)"
+          "details": "Parsed metrics from public HTML (subs=2050, last_post=2026-12-10T05:38:42.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T05:15:51.000Z"
+          "details": "Last post detected at 2026-12-10T05:38:42.000Z"
         }
       ],
       "metrics": {
         "subscribers": 2050,
-        "last_post_at": "2026-12-08T05:15:51.000Z",
-        "last_post_age_hours": 0.3
+        "last_post_at": "2026-12-10T05:38:42.000Z",
+        "last_post_age_hours": 0.9
       }
     },
     {
       "source_id": "tg-gresikmengaji",
-      "last_checked_at": "2026-12-08T05:32:04.352Z",
+      "last_checked_at": "2026-12-10T06:32:39.952Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -91,23 +91,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=524, last_post=2026-12-08T05:04:49.000Z)"
+          "details": "Parsed metrics from public HTML (subs=524, last_post=2026-12-10T03:59:01.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T05:04:49.000Z"
+          "details": "Last post detected at 2026-12-10T03:59:01.000Z"
         }
       ],
       "metrics": {
         "subscribers": 524,
-        "last_post_at": "2026-12-08T05:04:49.000Z",
-        "last_post_age_hours": 0.5
+        "last_post_at": "2026-12-10T03:59:01.000Z",
+        "last_post_age_hours": 2.6
       }
     },
     {
       "source_id": "tg-khalidbasalamahofficial",
-      "last_checked_at": "2026-12-08T05:32:10.075Z",
+      "last_checked_at": "2026-12-10T06:32:45.663Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -120,23 +120,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=68400, last_post=2026-12-08T04:24:32.000Z)"
+          "details": "Parsed metrics from public HTML (subs=68300, last_post=2026-12-10T05:57:42.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T04:24:32.000Z"
+          "details": "Last post detected at 2026-12-10T05:57:42.000Z"
         }
       ],
       "metrics": {
-        "subscribers": 68400,
-        "last_post_at": "2026-12-08T04:24:32.000Z",
-        "last_post_age_hours": 1.1
+        "subscribers": 68300,
+        "last_post_at": "2026-12-10T05:57:42.000Z",
+        "last_post_age_hours": 0.6
       }
     },
     {
       "source_id": "tg-fawaid-kangaswad",
-      "last_checked_at": "2026-12-08T05:32:15.799Z",
+      "last_checked_at": "2026-12-10T06:32:51.308Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -149,23 +149,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=12800, last_post=2026-12-08T01:09:35.000Z)"
+          "details": "Parsed metrics from public HTML (subs=12800, last_post=2026-12-10T05:17:02.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T01:09:35.000Z"
+          "details": "Last post detected at 2026-12-10T05:17:02.000Z"
         }
       ],
       "metrics": {
         "subscribers": 12800,
-        "last_post_at": "2026-12-08T01:09:35.000Z",
-        "last_post_age_hours": 4.4
+        "last_post_at": "2026-12-10T05:17:02.000Z",
+        "last_post_age_hours": 1.3
       }
     },
     {
       "source_id": "tg-muflihsafitraofficial",
-      "last_checked_at": "2026-12-08T05:32:21.443Z",
+      "last_checked_at": "2026-12-10T06:32:56.930Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -178,23 +178,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=7780, last_post=2026-12-07T06:44:10.000Z)"
+          "details": "Parsed metrics from public HTML (subs=7770, last_post=2026-12-09T05:45:18.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T06:44:10.000Z"
+          "details": "Last post detected at 2026-12-09T05:45:18.000Z"
         }
       ],
       "metrics": {
-        "subscribers": 7780,
-        "last_post_at": "2026-12-07T06:44:10.000Z",
-        "last_post_age_hours": 22.8
+        "subscribers": 7770,
+        "last_post_at": "2026-12-09T05:45:18.000Z",
+        "last_post_age_hours": 24.8
       }
     },
     {
       "source_id": "tg-ngangsukawruh",
-      "last_checked_at": "2026-12-08T05:32:27.162Z",
+      "last_checked_at": "2026-12-10T06:33:02.578Z",
       "platform": "tg",
       "status": "dead",
       "confidence_score": 0.65,
@@ -218,12 +218,12 @@
       "metrics": {
         "subscribers": 3610,
         "last_post_at": "2026-03-07T18:31:19.000Z",
-        "last_post_age_hours": 6611
+        "last_post_age_hours": 6660
       }
     },
     {
       "source_id": "tg-jadwalkajiankaskus",
-      "last_checked_at": "2026-12-08T05:32:32.782Z",
+      "last_checked_at": "2026-12-10T06:33:08.198Z",
       "platform": "tg",
       "status": "blocked",
       "confidence_score": 0.25,
@@ -252,7 +252,7 @@
     },
     {
       "source_id": "tg-infokajiansunnahsby",
-      "last_checked_at": "2026-12-08T05:32:38.739Z",
+      "last_checked_at": "2026-12-10T06:33:14.117Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -265,23 +265,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=834, last_post=2026-12-07T23:53:01.000Z)"
+          "details": "Parsed metrics from public HTML (subs=834, last_post=2026-12-09T23:51:30.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T23:53:01.000Z"
+          "details": "Last post detected at 2026-12-09T23:51:30.000Z"
         }
       ],
       "metrics": {
         "subscribers": 834,
-        "last_post_at": "2026-12-07T23:53:01.000Z",
-        "last_post_age_hours": 5.7
+        "last_post_at": "2026-12-09T23:51:30.000Z",
+        "last_post_age_hours": 6.7
       }
     },
     {
       "source_id": "tg-jadwalkajiansunnah",
-      "last_checked_at": "2026-12-08T05:32:44.287Z",
+      "last_checked_at": "2026-12-10T06:33:19.735Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -294,23 +294,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=2030, last_post=2026-12-08T01:19:40.000Z)"
+          "details": "Parsed metrics from public HTML (subs=2030, last_post=2026-12-10T02:07:16.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T01:19:40.000Z"
+          "details": "Last post detected at 2026-12-10T02:07:16.000Z"
         }
       ],
       "metrics": {
         "subscribers": 2030,
-        "last_post_at": "2026-12-08T01:19:40.000Z",
-        "last_post_age_hours": 4.2
+        "last_post_at": "2026-12-10T02:07:16.000Z",
+        "last_post_age_hours": 4.4
       }
     },
     {
       "source_id": "tg-rodjatv",
-      "last_checked_at": "2026-12-08T05:32:50.166Z",
+      "last_checked_at": "2026-12-10T06:33:25.494Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -323,23 +323,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=9820, last_post=2026-12-08T02:58:11.000Z)"
+          "details": "Parsed metrics from public HTML (subs=9820, last_post=2026-12-10T02:21:16.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T02:58:11.000Z"
+          "details": "Last post detected at 2026-12-10T02:21:16.000Z"
         }
       ],
       "metrics": {
         "subscribers": 9820,
-        "last_post_at": "2026-12-08T02:58:11.000Z",
-        "last_post_age_hours": 2.6
+        "last_post_at": "2026-12-10T02:21:16.000Z",
+        "last_post_age_hours": 4.2
       }
     },
     {
       "source_id": "tg-yufidtv",
-      "last_checked_at": "2026-12-08T05:32:55.840Z",
+      "last_checked_at": "2026-12-10T06:33:31.176Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -352,23 +352,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=25700, last_post=2026-12-07T10:17:01.000Z)"
+          "details": "Parsed metrics from public HTML (subs=25700, last_post=2026-12-09T06:54:43.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T10:17:01.000Z"
+          "details": "Last post detected at 2026-12-09T06:54:43.000Z"
         }
       ],
       "metrics": {
         "subscribers": 25700,
-        "last_post_at": "2026-12-07T10:17:01.000Z",
-        "last_post_age_hours": 19.3
+        "last_post_at": "2026-12-09T06:54:43.000Z",
+        "last_post_age_hours": 23.6
       }
     },
     {
       "source_id": "tg-muslimorid",
-      "last_checked_at": "2026-12-08T05:33:01.677Z",
+      "last_checked_at": "2026-12-10T06:33:36.912Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -381,23 +381,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=32100, last_post=2026-12-08T03:31:42.000Z)"
+          "details": "Parsed metrics from public HTML (subs=32100, last_post=2026-12-10T05:58:00.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T03:31:42.000Z"
+          "details": "Last post detected at 2026-12-10T05:58:00.000Z"
         }
       ],
       "metrics": {
         "subscribers": 32100,
-        "last_post_at": "2026-12-08T03:31:42.000Z",
-        "last_post_age_hours": 2
+        "last_post_at": "2026-12-10T05:58:00.000Z",
+        "last_post_age_hours": 0.6
       }
     },
     {
       "source_id": "tg-bbgalilmu",
-      "last_checked_at": "2026-12-08T05:33:07.173Z",
+      "last_checked_at": "2026-12-10T06:33:42.474Z",
       "platform": "tg",
       "status": "blocked",
       "confidence_score": 0.65,
@@ -410,7 +410,7 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=45, last_post=n/a)"
+          "details": "Parsed metrics from public HTML (subs=43, last_post=n/a)"
         },
         {
           "name": "freshness",
@@ -419,14 +419,14 @@
         }
       ],
       "metrics": {
-        "subscribers": 45,
+        "subscribers": 43,
         "last_post_at": null,
         "last_post_age_hours": null
       }
     },
     {
       "source_id": "tg-kajianislampedia",
-      "last_checked_at": "2026-12-08T05:33:13.130Z",
+      "last_checked_at": "2026-12-10T06:33:48.374Z",
       "platform": "tg",
       "status": "dead",
       "confidence_score": 0.65,
@@ -450,12 +450,12 @@
       "metrics": {
         "subscribers": null,
         "last_post_at": "2024-01-23T03:31:01.000Z",
-        "last_post_age_hours": 25202
+        "last_post_age_hours": 25251
       }
     },
     {
       "source_id": "tg-jadwalkajianid",
-      "last_checked_at": "2026-12-08T05:33:18.650Z",
+      "last_checked_at": "2026-12-10T06:33:53.925Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -468,23 +468,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=3940, last_post=2026-12-08T02:35:56.000Z)"
+          "details": "Parsed metrics from public HTML (subs=3930, last_post=2026-12-10T02:34:21.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T02:35:56.000Z"
+          "details": "Last post detected at 2026-12-10T02:34:21.000Z"
         }
       ],
       "metrics": {
-        "subscribers": 3940,
-        "last_post_at": "2026-12-08T02:35:56.000Z",
-        "last_post_age_hours": 3
+        "subscribers": 3930,
+        "last_post_at": "2026-12-10T02:34:21.000Z",
+        "last_post_age_hours": 4
       }
     },
     {
       "source_id": "tg-jadwalkajian-id",
-      "last_checked_at": "2026-12-08T05:33:24.496Z",
+      "last_checked_at": "2026-12-10T06:33:59.650Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -497,23 +497,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=542, last_post=2026-12-08T02:36:03.000Z)"
+          "details": "Parsed metrics from public HTML (subs=541, last_post=2026-12-10T02:34:06.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T02:36:03.000Z"
+          "details": "Last post detected at 2026-12-10T02:34:06.000Z"
         }
       ],
       "metrics": {
-        "subscribers": 542,
-        "last_post_at": "2026-12-08T02:36:03.000Z",
-        "last_post_age_hours": 3
+        "subscribers": 541,
+        "last_post_at": "2026-12-10T02:34:06.000Z",
+        "last_post_age_hours": 4
       }
     },
     {
       "source_id": "tg-syafiqrizabasalamah",
-      "last_checked_at": "2026-12-08T05:33:30.229Z",
+      "last_checked_at": "2026-12-10T06:34:05.462Z",
       "platform": "tg",
       "status": "dead",
       "confidence_score": 0.65,
@@ -537,12 +537,12 @@
       "metrics": {
         "subscribers": 80,
         "last_post_at": "2017-05-31T02:03:16.000Z",
-        "last_post_age_hours": 83475.5
+        "last_post_age_hours": 83524.5
       }
     },
     {
       "source_id": "tg-hsi-abdullahroy",
-      "last_checked_at": "2026-12-08T05:33:35.784Z",
+      "last_checked_at": "2026-12-10T06:34:10.939Z",
       "platform": "tg",
       "status": "blocked",
       "confidence_score": 0.25,
@@ -571,7 +571,7 @@
     },
     {
       "source_id": "tg-sijadwalkajian",
-      "last_checked_at": "2026-12-08T05:33:41.649Z",
+      "last_checked_at": "2026-12-10T06:34:16.849Z",
       "platform": "tg",
       "status": "blocked",
       "confidence_score": 0.65,
@@ -600,7 +600,7 @@
     },
     {
       "source_id": "tg-madrasahms",
-      "last_checked_at": "2026-12-08T05:33:47.620Z",
+      "last_checked_at": "2026-12-10T06:34:22.782Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -613,7 +613,7 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=6510, last_post=2026-12-08T01:39:24.000Z)"
+          "details": "Parsed metrics from public HTML (subs=6500, last_post=2026-12-08T01:39:24.000Z)"
         },
         {
           "name": "freshness",
@@ -622,17 +622,17 @@
         }
       ],
       "metrics": {
-        "subscribers": 6510,
+        "subscribers": 6500,
         "last_post_at": "2026-12-08T01:39:24.000Z",
-        "last_post_age_hours": 3.9
+        "last_post_age_hours": 52.9
       }
     },
     {
       "source_id": "tg-cahayasunnahkarawang",
-      "last_checked_at": "2026-12-08T05:33:53.334Z",
+      "last_checked_at": "2026-12-10T06:34:28.408Z",
       "platform": "tg",
-      "status": "stale",
-      "confidence_score": 0.82,
+      "status": "active",
+      "confidence_score": 1,
       "checks": [
         {
           "name": "http_fetch",
@@ -642,23 +642,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=627, last_post=2026-11-26T05:42:18.000Z)"
+          "details": "Parsed metrics from public HTML (subs=625, last_post=2026-12-09T10:01:01.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-11-26T05:42:18.000Z"
+          "details": "Last post detected at 2026-12-09T10:01:01.000Z"
         }
       ],
       "metrics": {
-        "subscribers": 627,
-        "last_post_at": "2026-11-26T05:42:18.000Z",
-        "last_post_age_hours": 287.9
+        "subscribers": 625,
+        "last_post_at": "2026-12-09T10:01:01.000Z",
+        "last_post_age_hours": 20.6
       }
     },
     {
       "source_id": "tg-kajiangabunganmtnurulhidayah",
-      "last_checked_at": "2026-12-08T05:33:59.030Z",
+      "last_checked_at": "2026-12-10T06:34:34.005Z",
       "platform": "tg",
       "status": "dead",
       "confidence_score": 0.65,
@@ -682,12 +682,12 @@
       "metrics": {
         "subscribers": 180,
         "last_post_at": "2026-09-10T03:23:22.000Z",
-        "last_post_age_hours": 2138.2
+        "last_post_age_hours": 2187.2
       }
     },
     {
       "source_id": "tg-mttabiinacc",
-      "last_checked_at": "2026-12-08T05:34:04.721Z",
+      "last_checked_at": "2026-12-10T06:34:39.754Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -700,26 +700,26 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=187, last_post=2026-12-08T00:51:04.000Z)"
+          "details": "Parsed metrics from public HTML (subs=187, last_post=2026-12-10T02:29:06.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T00:51:04.000Z"
+          "details": "Last post detected at 2026-12-10T02:29:06.000Z"
         }
       ],
       "metrics": {
         "subscribers": 187,
-        "last_post_at": "2026-12-08T00:51:04.000Z",
-        "last_post_age_hours": 4.7
+        "last_post_at": "2026-12-10T02:29:06.000Z",
+        "last_post_age_hours": 4.1
       }
     },
     {
       "source_id": "tg-mt-al-mawaddah",
-      "last_checked_at": "2026-12-08T05:34:10.260Z",
+      "last_checked_at": "2026-12-10T06:34:45.314Z",
       "platform": "tg",
       "status": "active",
-      "confidence_score": 1,
+      "confidence_score": 0.93,
       "checks": [
         {
           "name": "http_fetch",
@@ -729,7 +729,7 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=187, last_post=2026-12-05T23:27:10.000Z)"
+          "details": "Parsed metrics from public HTML (subs=188, last_post=2026-12-05T23:27:10.000Z)"
         },
         {
           "name": "freshness",
@@ -738,17 +738,17 @@
         }
       ],
       "metrics": {
-        "subscribers": 187,
+        "subscribers": 188,
         "last_post_at": "2026-12-05T23:27:10.000Z",
-        "last_post_age_hours": 54.1
+        "last_post_age_hours": 103.1
       }
     },
     {
       "source_id": "tg-madinahsalam",
-      "last_checked_at": "2026-12-08T05:34:15.864Z",
+      "last_checked_at": "2026-12-10T06:34:50.912Z",
       "platform": "tg",
       "status": "active",
-      "confidence_score": 1,
+      "confidence_score": 0.93,
       "checks": [
         {
           "name": "http_fetch",
@@ -769,15 +769,15 @@
       "metrics": {
         "subscribers": 11400,
         "last_post_at": "2026-12-06T06:39:25.000Z",
-        "last_post_age_hours": 46.9
+        "last_post_age_hours": 95.9
       }
     },
     {
       "source_id": "tg-rumahdakwahuk",
-      "last_checked_at": "2026-12-08T05:34:21.724Z",
+      "last_checked_at": "2026-12-10T06:34:56.564Z",
       "platform": "tg",
       "status": "active",
-      "confidence_score": 1,
+      "confidence_score": 0.93,
       "checks": [
         {
           "name": "http_fetch",
@@ -787,7 +787,7 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=337, last_post=2026-12-06T11:52:12.000Z)"
+          "details": "Parsed metrics from public HTML (subs=336, last_post=2026-12-06T11:52:12.000Z)"
         },
         {
           "name": "freshness",
@@ -796,14 +796,14 @@
         }
       ],
       "metrics": {
-        "subscribers": 337,
+        "subscribers": 336,
         "last_post_at": "2026-12-06T11:52:12.000Z",
-        "last_post_age_hours": 41.7
+        "last_post_age_hours": 90.7
       }
     },
     {
       "source_id": "tg-ahsantvofficial",
-      "last_checked_at": "2026-12-08T05:34:27.304Z",
+      "last_checked_at": "2026-12-10T06:35:02.138Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -816,23 +816,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=632, last_post=2026-12-07T23:12:57.000Z)"
+          "details": "Parsed metrics from public HTML (subs=630, last_post=2026-12-10T00:04:31.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T23:12:57.000Z"
+          "details": "Last post detected at 2026-12-10T00:04:31.000Z"
         }
       ],
       "metrics": {
-        "subscribers": 632,
-        "last_post_at": "2026-12-07T23:12:57.000Z",
-        "last_post_age_hours": 6.4
+        "subscribers": 630,
+        "last_post_at": "2026-12-10T00:04:31.000Z",
+        "last_post_age_hours": 6.5
       }
     },
     {
       "source_id": "tg-akademimuslimah",
-      "last_checked_at": "2026-12-08T05:34:32.948Z",
+      "last_checked_at": "2026-12-10T06:35:07.787Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -856,12 +856,12 @@
       "metrics": {
         "subscribers": 2480,
         "last_post_at": "2026-12-07T09:27:47.000Z",
-        "last_post_age_hours": 20.1
+        "last_post_age_hours": 69.1
       }
     },
     {
       "source_id": "tg-almughnicenter",
-      "last_checked_at": "2026-12-08T05:34:38.588Z",
+      "last_checked_at": "2026-12-10T06:35:13.501Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -885,12 +885,12 @@
       "metrics": {
         "subscribers": 406,
         "last_post_at": "2026-12-07T13:02:50.000Z",
-        "last_post_age_hours": 16.5
+        "last_post_age_hours": 65.5
       }
     },
     {
       "source_id": "tg-anbofficial",
-      "last_checked_at": "2026-12-08T05:34:44.189Z",
+      "last_checked_at": "2026-12-10T06:35:19.093Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -903,23 +903,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=9470, last_post=2026-12-08T02:34:48.000Z)"
+          "details": "Parsed metrics from public HTML (subs=9470, last_post=2026-12-10T06:26:31.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T02:34:48.000Z"
+          "details": "Last post detected at 2026-12-10T06:26:31.000Z"
         }
       ],
       "metrics": {
         "subscribers": 9470,
-        "last_post_at": "2026-12-08T02:34:48.000Z",
-        "last_post_age_hours": 3
+        "last_post_at": "2026-12-10T06:26:31.000Z",
+        "last_post_age_hours": 0.1
       }
     },
     {
       "source_id": "tg-babussalamassunnah",
-      "last_checked_at": "2026-12-08T05:34:49.843Z",
+      "last_checked_at": "2026-12-10T06:35:24.847Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -932,23 +932,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=1630, last_post=2026-12-08T00:44:57.000Z)"
+          "details": "Parsed metrics from public HTML (subs=1630, last_post=2026-12-10T04:34:12.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T00:44:57.000Z"
+          "details": "Last post detected at 2026-12-10T04:34:12.000Z"
         }
       ],
       "metrics": {
         "subscribers": 1630,
-        "last_post_at": "2026-12-08T00:44:57.000Z",
-        "last_post_age_hours": 4.8
+        "last_post_at": "2026-12-10T04:34:12.000Z",
+        "last_post_age_hours": 2
       }
     },
     {
       "source_id": "tg-bestie-mengaji",
-      "last_checked_at": "2026-12-08T05:34:55.519Z",
+      "last_checked_at": "2026-12-10T06:35:30.431Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -961,23 +961,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=176, last_post=2026-12-06T08:40:35.000Z)"
+          "details": "Parsed metrics from public HTML (subs=176, last_post=2026-12-08T07:41:55.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-06T08:40:35.000Z"
+          "details": "Last post detected at 2026-12-08T07:41:55.000Z"
         }
       ],
       "metrics": {
         "subscribers": 176,
-        "last_post_at": "2026-12-06T08:40:35.000Z",
-        "last_post_age_hours": 44.9
+        "last_post_at": "2026-12-08T07:41:55.000Z",
+        "last_post_age_hours": 46.9
       }
     },
     {
       "source_id": "tg-daarunnisaaindonesia",
-      "last_checked_at": "2026-12-08T05:35:01.108Z",
+      "last_checked_at": "2026-12-10T06:35:36.101Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -990,23 +990,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=12400, last_post=2026-12-07T08:33:53.000Z)"
+          "details": "Parsed metrics from public HTML (subs=12400, last_post=2026-12-10T04:13:56.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T08:33:53.000Z"
+          "details": "Last post detected at 2026-12-10T04:13:56.000Z"
         }
       ],
       "metrics": {
         "subscribers": 12400,
-        "last_post_at": "2026-12-07T08:33:53.000Z",
-        "last_post_age_hours": 21
+        "last_post_at": "2026-12-10T04:13:56.000Z",
+        "last_post_age_hours": 2.4
       }
     },
     {
       "source_id": "tg-dirosahislamiyah",
-      "last_checked_at": "2026-12-08T05:35:06.812Z",
+      "last_checked_at": "2026-12-10T06:35:41.731Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1019,23 +1019,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=3110, last_post=2026-12-07T20:00:07.000Z)"
+          "details": "Parsed metrics from public HTML (subs=3100, last_post=2026-12-09T13:15:32.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T20:00:07.000Z"
+          "details": "Last post detected at 2026-12-09T13:15:32.000Z"
         }
       ],
       "metrics": {
-        "subscribers": 3110,
-        "last_post_at": "2026-12-07T20:00:07.000Z",
-        "last_post_age_hours": 9.6
+        "subscribers": 3100,
+        "last_post_at": "2026-12-09T13:15:32.000Z",
+        "last_post_age_hours": 17.3
       }
     },
     {
       "source_id": "tg-djazuliruhanbasyir",
-      "last_checked_at": "2026-12-08T05:35:12.377Z",
+      "last_checked_at": "2026-12-10T06:35:47.341Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1048,23 +1048,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=512, last_post=2026-12-07T19:34:41.000Z)"
+          "details": "Parsed metrics from public HTML (subs=512, last_post=2026-12-09T13:45:31.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T19:34:41.000Z"
+          "details": "Last post detected at 2026-12-09T13:45:31.000Z"
         }
       ],
       "metrics": {
         "subscribers": 512,
-        "last_post_at": "2026-12-07T19:34:41.000Z",
-        "last_post_age_hours": 10
+        "last_post_at": "2026-12-09T13:45:31.000Z",
+        "last_post_age_hours": 16.8
       }
     },
     {
       "source_id": "tg-dzulqarnainms",
-      "last_checked_at": "2026-12-08T05:35:17.989Z",
+      "last_checked_at": "2026-12-10T06:35:52.966Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1077,23 +1077,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=13400, last_post=2026-12-07T09:06:54.000Z)"
+          "details": "Parsed metrics from public HTML (subs=13400, last_post=2026-12-09T22:14:16.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T09:06:54.000Z"
+          "details": "Last post detected at 2026-12-09T22:14:16.000Z"
         }
       ],
       "metrics": {
         "subscribers": 13400,
-        "last_post_at": "2026-12-07T09:06:54.000Z",
-        "last_post_age_hours": 20.5
+        "last_post_at": "2026-12-09T22:14:16.000Z",
+        "last_post_age_hours": 8.4
       }
     },
     {
       "source_id": "tg-fastabiqulkhayraataustralia",
-      "last_checked_at": "2026-12-08T05:35:23.590Z",
+      "last_checked_at": "2026-12-10T06:35:58.586Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 0.93,
@@ -1106,7 +1106,7 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=343, last_post=2026-12-03T22:20:54.000Z)"
+          "details": "Parsed metrics from public HTML (subs=342, last_post=2026-12-03T22:20:54.000Z)"
         },
         {
           "name": "freshness",
@@ -1115,14 +1115,14 @@
         }
       ],
       "metrics": {
-        "subscribers": 343,
+        "subscribers": 342,
         "last_post_at": "2026-12-03T22:20:54.000Z",
-        "last_post_age_hours": 103.2
+        "last_post_age_hours": 152.3
       }
     },
     {
       "source_id": "tg-hsiberbagi",
-      "last_checked_at": "2026-12-08T05:35:29.167Z",
+      "last_checked_at": "2026-12-10T06:36:04.198Z",
       "platform": "tg",
       "status": "dead",
       "confidence_score": 0.65,
@@ -1146,12 +1146,12 @@
       "metrics": {
         "subscribers": 641,
         "last_post_at": "2026-07-03T00:38:05.000Z",
-        "last_post_age_hours": 3797
+        "last_post_age_hours": 3846
       }
     },
     {
       "source_id": "tg-imammalikbandung",
-      "last_checked_at": "2026-12-08T05:35:34.760Z",
+      "last_checked_at": "2026-12-10T06:36:09.866Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1164,23 +1164,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=396, last_post=2026-12-07T22:04:24.000Z)"
+          "details": "Parsed metrics from public HTML (subs=396, last_post=2026-12-09T12:05:08.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T22:04:24.000Z"
+          "details": "Last post detected at 2026-12-09T12:05:08.000Z"
         }
       ],
       "metrics": {
         "subscribers": 396,
-        "last_post_at": "2026-12-07T22:04:24.000Z",
-        "last_post_age_hours": 7.5
+        "last_post_at": "2026-12-09T12:05:08.000Z",
+        "last_post_age_hours": 18.5
       }
     },
     {
       "source_id": "tg-indonesiabertauhid",
-      "last_checked_at": "2026-12-08T05:35:40.355Z",
+      "last_checked_at": "2026-12-10T06:36:15.487Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1193,23 +1193,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=20100, last_post=2026-12-08T03:31:44.000Z)"
+          "details": "Parsed metrics from public HTML (subs=20100, last_post=2026-12-10T02:53:51.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T03:31:44.000Z"
+          "details": "Last post detected at 2026-12-10T02:53:51.000Z"
         }
       ],
       "metrics": {
         "subscribers": 20100,
-        "last_post_at": "2026-12-08T03:31:44.000Z",
-        "last_post_age_hours": 2.1
+        "last_post_at": "2026-12-10T02:53:51.000Z",
+        "last_post_age_hours": 3.7
       }
     },
     {
       "source_id": "tg-infokajiansunnahgis",
-      "last_checked_at": "2026-12-08T05:35:45.950Z",
+      "last_checked_at": "2026-12-10T06:36:21.060Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1222,23 +1222,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=2120, last_post=2026-12-07T14:23:21.000Z)"
+          "details": "Parsed metrics from public HTML (subs=2120, last_post=2026-12-09T15:07:22.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T14:23:21.000Z"
+          "details": "Last post detected at 2026-12-09T15:07:22.000Z"
         }
       ],
       "metrics": {
         "subscribers": 2120,
-        "last_post_at": "2026-12-07T14:23:21.000Z",
-        "last_post_age_hours": 15.2
+        "last_post_at": "2026-12-09T15:07:22.000Z",
+        "last_post_age_hours": 15.5
       }
     },
     {
       "source_id": "tg-journeymuflihsafitra",
-      "last_checked_at": "2026-12-08T05:35:51.529Z",
+      "last_checked_at": "2026-12-10T06:36:26.682Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 0.93,
@@ -1262,12 +1262,12 @@
       "metrics": {
         "subscribers": 117,
         "last_post_at": "2026-12-03T08:31:50.000Z",
-        "last_post_age_hours": 117.1
+        "last_post_age_hours": 166.1
       }
     },
     {
       "source_id": "tg-kajiansisesa",
-      "last_checked_at": "2026-12-08T05:35:57.084Z",
+      "last_checked_at": "2026-12-10T06:36:32.235Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1280,23 +1280,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=5870, last_post=2026-12-07T15:19:31.000Z)"
+          "details": "Parsed metrics from public HTML (subs=5860, last_post=2026-12-09T14:56:05.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T15:19:31.000Z"
+          "details": "Last post detected at 2026-12-09T14:56:05.000Z"
         }
       ],
       "metrics": {
-        "subscribers": 5870,
-        "last_post_at": "2026-12-07T15:19:31.000Z",
-        "last_post_age_hours": 14.3
+        "subscribers": 5860,
+        "last_post_at": "2026-12-09T14:56:05.000Z",
+        "last_post_age_hours": 15.7
       }
     },
     {
       "source_id": "tg-kajiankakyogi",
-      "last_checked_at": "2026-12-08T05:36:02.718Z",
+      "last_checked_at": "2026-12-10T06:36:37.938Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1320,12 +1320,12 @@
       "metrics": {
         "subscribers": 1340,
         "last_post_at": "2026-12-08T02:59:40.000Z",
-        "last_post_age_hours": 2.6
+        "last_post_age_hours": 51.6
       }
     },
     {
       "source_id": "tg-kajiankhasanah",
-      "last_checked_at": "2026-12-08T05:36:08.352Z",
+      "last_checked_at": "2026-12-10T06:36:43.559Z",
       "platform": "tg",
       "status": "blocked",
       "confidence_score": 0.65,
@@ -1338,7 +1338,7 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=370, last_post=n/a)"
+          "details": "Parsed metrics from public HTML (subs=368, last_post=n/a)"
         },
         {
           "name": "freshness",
@@ -1347,14 +1347,14 @@
         }
       ],
       "metrics": {
-        "subscribers": 370,
+        "subscribers": 368,
         "last_post_at": null,
         "last_post_age_hours": null
       }
     },
     {
       "source_id": "tg-kajianmaira",
-      "last_checked_at": "2026-12-08T05:36:14.299Z",
+      "last_checked_at": "2026-12-10T06:36:49.486Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1367,23 +1367,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=402, last_post=2026-12-08T02:19:01.000Z)"
+          "details": "Parsed metrics from public HTML (subs=402, last_post=2026-12-09T09:40:35.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T02:19:01.000Z"
+          "details": "Last post detected at 2026-12-09T09:40:35.000Z"
         }
       ],
       "metrics": {
         "subscribers": 402,
-        "last_post_at": "2026-12-08T02:19:01.000Z",
-        "last_post_age_hours": 3.3
+        "last_post_at": "2026-12-09T09:40:35.000Z",
+        "last_post_age_hours": 20.9
       }
     },
     {
       "source_id": "tg-kajiantebet",
-      "last_checked_at": "2026-12-08T05:36:19.877Z",
+      "last_checked_at": "2026-12-10T06:36:55.160Z",
       "platform": "tg",
       "status": "blocked",
       "confidence_score": 0.65,
@@ -1412,7 +1412,7 @@
     },
     {
       "source_id": "tg-kajianustadzabduh",
-      "last_checked_at": "2026-12-08T05:36:25.824Z",
+      "last_checked_at": "2026-12-10T06:37:01.098Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1425,23 +1425,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=4690, last_post=2026-12-08T02:55:22.000Z)"
+          "details": "Parsed metrics from public HTML (subs=4690, last_post=2026-12-10T02:25:10.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T02:55:22.000Z"
+          "details": "Last post detected at 2026-12-10T02:25:10.000Z"
         }
       ],
       "metrics": {
         "subscribers": 4690,
-        "last_post_at": "2026-12-08T02:55:22.000Z",
-        "last_post_age_hours": 2.7
+        "last_post_at": "2026-12-10T02:25:10.000Z",
+        "last_post_age_hours": 4.2
       }
     },
     {
       "source_id": "tg-kakerlanbercerita",
-      "last_checked_at": "2026-12-08T05:36:31.472Z",
+      "last_checked_at": "2026-12-10T06:37:06.798Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1454,23 +1454,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=8110, last_post=2026-12-08T04:03:59.000Z)"
+          "details": "Parsed metrics from public HTML (subs=8110, last_post=2026-12-10T03:18:49.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T04:03:59.000Z"
+          "details": "Last post detected at 2026-12-10T03:18:49.000Z"
         }
       ],
       "metrics": {
         "subscribers": 8110,
-        "last_post_at": "2026-12-08T04:03:59.000Z",
-        "last_post_age_hours": 1.5
+        "last_post_at": "2026-12-10T03:18:49.000Z",
+        "last_post_age_hours": 3.3
       }
     },
     {
       "source_id": "tg-majelisilmubalikpapan",
-      "last_checked_at": "2026-12-08T05:36:37.166Z",
+      "last_checked_at": "2026-12-10T06:37:12.546Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1483,23 +1483,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=4640, last_post=2026-12-07T09:05:03.000Z)"
+          "details": "Parsed metrics from public HTML (subs=4640, last_post=2026-12-09T13:45:12.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T09:05:03.000Z"
+          "details": "Last post detected at 2026-12-09T13:45:12.000Z"
         }
       ],
       "metrics": {
         "subscribers": 4640,
-        "last_post_at": "2026-12-07T09:05:03.000Z",
-        "last_post_age_hours": 20.5
+        "last_post_at": "2026-12-09T13:45:12.000Z",
+        "last_post_age_hours": 16.9
       }
     },
     {
       "source_id": "tg-majelisimamnawawi",
-      "last_checked_at": "2026-12-08T05:36:42.770Z",
+      "last_checked_at": "2026-12-10T06:37:18.209Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1512,23 +1512,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=1090, last_post=2026-12-08T03:56:18.000Z)"
+          "details": "Parsed metrics from public HTML (subs=1090, last_post=2026-12-10T06:15:45.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T03:56:18.000Z"
+          "details": "Last post detected at 2026-12-10T06:15:45.000Z"
         }
       ],
       "metrics": {
         "subscribers": 1090,
-        "last_post_at": "2026-12-08T03:56:18.000Z",
-        "last_post_age_hours": 1.7
+        "last_post_at": "2026-12-10T06:15:45.000Z",
+        "last_post_age_hours": 0.4
       }
     },
     {
       "source_id": "tg-majelistaklim-inammuslimah",
-      "last_checked_at": "2026-12-08T05:36:48.477Z",
+      "last_checked_at": "2026-12-10T06:37:24.144Z",
       "platform": "tg",
       "status": "blocked",
       "confidence_score": 0.65,
@@ -1557,7 +1557,7 @@
     },
     {
       "source_id": "tg-masjidalhayah",
-      "last_checked_at": "2026-12-08T05:36:54.429Z",
+      "last_checked_at": "2026-12-10T06:37:30.062Z",
       "platform": "tg",
       "status": "blocked",
       "confidence_score": 0.65,
@@ -1586,7 +1586,7 @@
     },
     {
       "source_id": "tg-masjidalkautsarsolo",
-      "last_checked_at": "2026-12-08T05:37:00.336Z",
+      "last_checked_at": "2026-12-10T06:37:35.997Z",
       "platform": "tg",
       "status": "blocked",
       "confidence_score": 0.65,
@@ -1615,7 +1615,7 @@
     },
     {
       "source_id": "tg-masjidhijauofficial",
-      "last_checked_at": "2026-12-08T05:37:06.346Z",
+      "last_checked_at": "2026-12-10T06:37:41.915Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1628,23 +1628,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=814, last_post=2026-12-07T12:14:00.000Z)"
+          "details": "Parsed metrics from public HTML (subs=814, last_post=2026-12-08T10:09:15.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T12:14:00.000Z"
+          "details": "Last post detected at 2026-12-08T10:09:15.000Z"
         }
       ],
       "metrics": {
         "subscribers": 814,
-        "last_post_at": "2026-12-07T12:14:00.000Z",
-        "last_post_age_hours": 17.4
+        "last_post_at": "2026-12-08T10:09:15.000Z",
+        "last_post_age_hours": 44.5
       }
     },
     {
       "source_id": "tg-masjidjamilurrahmanjogja",
-      "last_checked_at": "2026-12-08T05:37:11.954Z",
+      "last_checked_at": "2026-12-10T06:37:47.572Z",
       "platform": "tg",
       "status": "dead",
       "confidence_score": 0.65,
@@ -1668,12 +1668,12 @@
       "metrics": {
         "subscribers": 61,
         "last_post_at": "2026-05-26T02:58:55.000Z",
-        "last_post_age_hours": 4706.6
+        "last_post_age_hours": 4755.6
       }
     },
     {
       "source_id": "tg-masjidmenaraiman",
-      "last_checked_at": "2026-12-08T05:37:17.678Z",
+      "last_checked_at": "2026-12-10T06:37:53.402Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 0.93,
@@ -1697,12 +1697,12 @@
       "metrics": {
         "subscribers": 268,
         "last_post_at": "2026-12-04T21:46:43.000Z",
-        "last_post_age_hours": 79.8
+        "last_post_age_hours": 128.9
       }
     },
     {
       "source_id": "tg-masjidnurullah",
-      "last_checked_at": "2026-12-08T05:37:23.292Z",
+      "last_checked_at": "2026-12-10T06:37:59.065Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1715,23 +1715,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=2310, last_post=2026-12-07T06:15:16.000Z)"
+          "details": "Parsed metrics from public HTML (subs=2300, last_post=2026-12-09T08:10:32.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T06:15:16.000Z"
+          "details": "Last post detected at 2026-12-09T08:10:32.000Z"
         }
       ],
       "metrics": {
-        "subscribers": 2310,
-        "last_post_at": "2026-12-07T06:15:16.000Z",
-        "last_post_age_hours": 23.4
+        "subscribers": 2300,
+        "last_post_at": "2026-12-09T08:10:32.000Z",
+        "last_post_age_hours": 22.5
       }
     },
     {
       "source_id": "tg-masjidpogungdalangan",
-      "last_checked_at": "2026-12-08T05:37:28.894Z",
+      "last_checked_at": "2026-12-10T06:38:04.670Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1744,23 +1744,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=2290, last_post=2026-12-08T03:29:19.000Z)"
+          "details": "Parsed metrics from public HTML (subs=2290, last_post=2026-12-10T06:17:52.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T03:29:19.000Z"
+          "details": "Last post detected at 2026-12-10T06:17:52.000Z"
         }
       ],
       "metrics": {
         "subscribers": 2290,
-        "last_post_at": "2026-12-08T03:29:19.000Z",
-        "last_post_age_hours": 2.1
+        "last_post_at": "2026-12-10T06:17:52.000Z",
+        "last_post_age_hours": 0.3
       }
     },
     {
       "source_id": "tg-masjidpogungraya",
-      "last_checked_at": "2026-12-08T05:37:34.477Z",
+      "last_checked_at": "2026-12-10T06:38:10.319Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1773,23 +1773,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=1050, last_post=2026-12-08T00:40:41.000Z)"
+          "details": "Parsed metrics from public HTML (subs=1050, last_post=2026-12-10T00:29:22.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T00:40:41.000Z"
+          "details": "Last post detected at 2026-12-10T00:29:22.000Z"
         }
       ],
       "metrics": {
         "subscribers": 1050,
-        "last_post_at": "2026-12-08T00:40:41.000Z",
-        "last_post_age_hours": 4.9
+        "last_post_at": "2026-12-10T00:29:22.000Z",
+        "last_post_age_hours": 6.1
       }
     },
     {
       "source_id": "tg-mnibmsquarelt7",
-      "last_checked_at": "2026-12-08T05:37:40.161Z",
+      "last_checked_at": "2026-12-10T06:38:16.011Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1802,23 +1802,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=7520, last_post=2026-12-07T06:31:46.000Z)"
+          "details": "Parsed metrics from public HTML (subs=7520, last_post=2026-12-09T05:43:07.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T06:31:46.000Z"
+          "details": "Last post detected at 2026-12-09T05:43:07.000Z"
         }
       ],
       "metrics": {
         "subscribers": 7520,
-        "last_post_at": "2026-12-07T06:31:46.000Z",
-        "last_post_age_hours": 23.1
+        "last_post_at": "2026-12-09T05:43:07.000Z",
+        "last_post_age_hours": 24.9
       }
     },
     {
       "source_id": "tg-msaalfata",
-      "last_checked_at": "2026-12-08T05:37:45.689Z",
+      "last_checked_at": "2026-12-10T06:38:21.601Z",
       "platform": "tg",
       "status": "stale",
       "confidence_score": 0.82,
@@ -1842,12 +1842,12 @@
       "metrics": {
         "subscribers": 147,
         "last_post_at": "2026-11-29T03:36:22.000Z",
-        "last_post_age_hours": 218
+        "last_post_age_hours": 267
       }
     },
     {
       "source_id": "tg-mt-awwaabiin",
-      "last_checked_at": "2026-12-08T05:37:51.325Z",
+      "last_checked_at": "2026-12-10T06:38:27.303Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1860,23 +1860,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=407, last_post=2026-12-07T22:28:15.000Z)"
+          "details": "Parsed metrics from public HTML (subs=407, last_post=2026-12-09T13:32:53.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T22:28:15.000Z"
+          "details": "Last post detected at 2026-12-09T13:32:53.000Z"
         }
       ],
       "metrics": {
         "subscribers": 407,
-        "last_post_at": "2026-12-07T22:28:15.000Z",
-        "last_post_age_hours": 7.2
+        "last_post_at": "2026-12-09T13:32:53.000Z",
+        "last_post_age_hours": 17.1
       }
     },
     {
       "source_id": "tg-mt-khadiijah",
-      "last_checked_at": "2026-12-08T05:37:56.856Z",
+      "last_checked_at": "2026-12-10T06:38:32.918Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1889,23 +1889,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=1640, last_post=2026-12-07T22:50:37.000Z)"
+          "details": "Parsed metrics from public HTML (subs=1640, last_post=2026-12-09T22:43:07.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T22:50:37.000Z"
+          "details": "Last post detected at 2026-12-09T22:43:07.000Z"
         }
       ],
       "metrics": {
         "subscribers": 1640,
-        "last_post_at": "2026-12-07T22:50:37.000Z",
-        "last_post_age_hours": 6.8
+        "last_post_at": "2026-12-09T22:43:07.000Z",
+        "last_post_age_hours": 7.9
       }
     },
     {
       "source_id": "tg-mtalikhlashjbe",
-      "last_checked_at": "2026-12-08T05:38:02.485Z",
+      "last_checked_at": "2026-12-10T06:38:38.535Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1918,23 +1918,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=93, last_post=2026-12-06T09:38:56.000Z)"
+          "details": "Parsed metrics from public HTML (subs=92, last_post=2026-12-09T21:58:49.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-06T09:38:56.000Z"
+          "details": "Last post detected at 2026-12-09T21:58:49.000Z"
         }
       ],
       "metrics": {
-        "subscribers": 93,
-        "last_post_at": "2026-12-06T09:38:56.000Z",
-        "last_post_age_hours": 44
+        "subscribers": 92,
+        "last_post_at": "2026-12-09T21:58:49.000Z",
+        "last_post_age_hours": 8.7
       }
     },
     {
       "source_id": "tg-muadzbinjabal",
-      "last_checked_at": "2026-12-08T05:38:08.108Z",
+      "last_checked_at": "2026-12-10T06:38:44.175Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1947,23 +1947,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=1940, last_post=2026-12-07T12:40:14.000Z)"
+          "details": "Parsed metrics from public HTML (subs=1940, last_post=2026-12-10T05:51:44.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T12:40:14.000Z"
+          "details": "Last post detected at 2026-12-10T05:51:44.000Z"
         }
       ],
       "metrics": {
         "subscribers": 1940,
-        "last_post_at": "2026-12-07T12:40:14.000Z",
-        "last_post_age_hours": 17
+        "last_post_at": "2026-12-10T05:51:44.000Z",
+        "last_post_age_hours": 0.8
       }
     },
     {
       "source_id": "tg-muhammadnuzuldzikri",
-      "last_checked_at": "2026-12-08T05:38:13.704Z",
+      "last_checked_at": "2026-12-10T06:38:49.770Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -1976,23 +1976,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=48900, last_post=2026-12-08T02:36:15.000Z)"
+          "details": "Parsed metrics from public HTML (subs=48900, last_post=2026-12-10T04:13:55.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T02:36:15.000Z"
+          "details": "Last post detected at 2026-12-10T04:13:55.000Z"
         }
       ],
       "metrics": {
         "subscribers": 48900,
-        "last_post_at": "2026-12-08T02:36:15.000Z",
-        "last_post_age_hours": 3
+        "last_post_at": "2026-12-10T04:13:55.000Z",
+        "last_post_age_hours": 2.4
       }
     },
     {
       "source_id": "tg-muniralearningpartner",
-      "last_checked_at": "2026-12-08T05:38:19.273Z",
+      "last_checked_at": "2026-12-10T06:38:55.339Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -2005,23 +2005,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=4050, last_post=2026-12-07T05:00:25.000Z)"
+          "details": "Parsed metrics from public HTML (subs=4050, last_post=2026-12-09T03:30:02.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T05:00:25.000Z"
+          "details": "Last post detected at 2026-12-09T03:30:02.000Z"
         }
       ],
       "metrics": {
         "subscribers": 4050,
-        "last_post_at": "2026-12-07T05:00:25.000Z",
-        "last_post_age_hours": 24.6
+        "last_post_at": "2026-12-09T03:30:02.000Z",
+        "last_post_age_hours": 27.1
       }
     },
     {
       "source_id": "tg-muslimafiyah",
-      "last_checked_at": "2026-12-08T05:38:24.923Z",
+      "last_checked_at": "2026-12-10T06:39:00.957Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -2034,23 +2034,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=17100, last_post=2026-12-07T07:35:28.000Z)"
+          "details": "Parsed metrics from public HTML (subs=17100, last_post=2026-12-09T08:57:17.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T07:35:28.000Z"
+          "details": "Last post detected at 2026-12-09T08:57:17.000Z"
         }
       ],
       "metrics": {
         "subscribers": 17100,
-        "last_post_at": "2026-12-07T07:35:28.000Z",
-        "last_post_age_hours": 22
+        "last_post_at": "2026-12-09T08:57:17.000Z",
+        "last_post_age_hours": 21.7
       }
     },
     {
       "source_id": "tg-mutiarailmunafi",
-      "last_checked_at": "2026-12-08T05:38:30.593Z",
+      "last_checked_at": "2026-12-10T06:39:06.611Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -2063,23 +2063,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=3880, last_post=2026-12-06T01:09:39.000Z)"
+          "details": "Parsed metrics from public HTML (subs=3880, last_post=2026-12-10T00:35:17.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-06T01:09:39.000Z"
+          "details": "Last post detected at 2026-12-10T00:35:17.000Z"
         }
       ],
       "metrics": {
         "subscribers": 3880,
-        "last_post_at": "2026-12-06T01:09:39.000Z",
-        "last_post_age_hours": 52.5
+        "last_post_at": "2026-12-10T00:35:17.000Z",
+        "last_post_age_hours": 6.1
       }
     },
     {
       "source_id": "tg-najmiumar",
-      "last_checked_at": "2026-12-08T05:38:36.227Z",
+      "last_checked_at": "2026-12-10T06:39:12.235Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -2092,23 +2092,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=31300, last_post=2026-12-07T04:03:30.000Z)"
+          "details": "Parsed metrics from public HTML (subs=31400, last_post=2026-12-10T05:32:40.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T04:03:30.000Z"
+          "details": "Last post detected at 2026-12-10T05:32:40.000Z"
         }
       ],
       "metrics": {
-        "subscribers": 31300,
-        "last_post_at": "2026-12-07T04:03:30.000Z",
-        "last_post_age_hours": 25.6
+        "subscribers": 31400,
+        "last_post_at": "2026-12-10T05:32:40.000Z",
+        "last_post_age_hours": 1.1
       }
     },
     {
       "source_id": "tg-penuntutilmubogor",
-      "last_checked_at": "2026-12-08T05:38:41.876Z",
+      "last_checked_at": "2026-12-10T06:39:17.863Z",
       "platform": "tg",
       "status": "blocked",
       "confidence_score": 0.65,
@@ -2137,7 +2137,7 @@
     },
     {
       "source_id": "tg-pesantrenluluwalmarjan",
-      "last_checked_at": "2026-12-08T05:38:47.809Z",
+      "last_checked_at": "2026-12-10T06:39:23.780Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -2150,23 +2150,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=247, last_post=2026-12-07T11:25:10.000Z)"
+          "details": "Parsed metrics from public HTML (subs=247, last_post=2026-12-10T03:30:23.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T11:25:10.000Z"
+          "details": "Last post detected at 2026-12-10T03:30:23.000Z"
         }
       ],
       "metrics": {
         "subscribers": 247,
-        "last_post_at": "2026-12-07T11:25:10.000Z",
-        "last_post_age_hours": 18.2
+        "last_post_at": "2026-12-10T03:30:23.000Z",
+        "last_post_age_hours": 3.2
       }
     },
     {
       "source_id": "tg-pomm-id",
-      "last_checked_at": "2026-12-08T05:38:53.446Z",
+      "last_checked_at": "2026-12-10T06:39:29.389Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 0.93,
@@ -2190,12 +2190,12 @@
       "metrics": {
         "subscribers": 751,
         "last_post_at": "2026-12-04T15:41:40.000Z",
-        "last_post_age_hours": 86
+        "last_post_age_hours": 135
       }
     },
     {
       "source_id": "tg-radiotarbiyahsunnah",
-      "last_checked_at": "2026-12-08T05:38:59.118Z",
+      "last_checked_at": "2026-12-10T06:39:35.072Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -2208,26 +2208,26 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=3460, last_post=2026-12-08T03:03:22.000Z)"
+          "details": "Parsed metrics from public HTML (subs=3450, last_post=2026-12-10T05:48:44.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T03:03:22.000Z"
+          "details": "Last post detected at 2026-12-10T05:48:44.000Z"
         }
       ],
       "metrics": {
-        "subscribers": 3460,
-        "last_post_at": "2026-12-08T03:03:22.000Z",
-        "last_post_age_hours": 2.6
+        "subscribers": 3450,
+        "last_post_at": "2026-12-10T05:48:44.000Z",
+        "last_post_age_hours": 0.8
       }
     },
     {
       "source_id": "tg-sahabatmuslimtv",
-      "last_checked_at": "2026-12-08T05:39:04.731Z",
+      "last_checked_at": "2026-12-10T06:39:40.708Z",
       "platform": "tg",
       "status": "active",
-      "confidence_score": 1,
+      "confidence_score": 0.93,
       "checks": [
         {
           "name": "http_fetch",
@@ -2237,7 +2237,7 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=302, last_post=2026-12-06T03:16:02.000Z)"
+          "details": "Parsed metrics from public HTML (subs=303, last_post=2026-12-06T03:16:02.000Z)"
         },
         {
           "name": "freshness",
@@ -2246,14 +2246,14 @@
         }
       ],
       "metrics": {
-        "subscribers": 302,
+        "subscribers": 303,
         "last_post_at": "2026-12-06T03:16:02.000Z",
-        "last_post_age_hours": 50.4
+        "last_post_age_hours": 99.4
       }
     },
     {
       "source_id": "tg-salamtsl",
-      "last_checked_at": "2026-12-08T05:39:10.368Z",
+      "last_checked_at": "2026-12-10T06:39:46.309Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -2266,26 +2266,26 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=3280, last_post=2026-12-08T04:17:41.000Z)"
+          "details": "Parsed metrics from public HTML (subs=3270, last_post=2026-12-10T02:34:22.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T04:17:41.000Z"
+          "details": "Last post detected at 2026-12-10T02:34:22.000Z"
         }
       ],
       "metrics": {
-        "subscribers": 3280,
-        "last_post_at": "2026-12-08T04:17:41.000Z",
-        "last_post_age_hours": 1.4
+        "subscribers": 3270,
+        "last_post_at": "2026-12-10T02:34:22.000Z",
+        "last_post_age_hours": 4.1
       }
     },
     {
       "source_id": "tg-simamedia",
-      "last_checked_at": "2026-12-08T05:39:16.030Z",
+      "last_checked_at": "2026-12-10T06:39:51.999Z",
       "platform": "tg",
-      "status": "stale",
-      "confidence_score": 0.82,
+      "status": "active",
+      "confidence_score": 1,
       "checks": [
         {
           "name": "http_fetch",
@@ -2295,23 +2295,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=48, last_post=2026-11-30T03:01:13.000Z)"
+          "details": "Parsed metrics from public HTML (subs=48, last_post=2026-12-08T06:40:02.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-11-30T03:01:13.000Z"
+          "details": "Last post detected at 2026-12-08T06:40:02.000Z"
         }
       ],
       "metrics": {
         "subscribers": 48,
-        "last_post_at": "2026-11-30T03:01:13.000Z",
-        "last_post_age_hours": 194.6
+        "last_post_at": "2026-12-08T06:40:02.000Z",
+        "last_post_age_hours": 48
       }
     },
     {
       "source_id": "tg-stdiis-jember",
-      "last_checked_at": "2026-12-08T05:39:21.791Z",
+      "last_checked_at": "2026-12-10T06:39:57.583Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -2324,23 +2324,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=631, last_post=2026-12-07T02:38:21.000Z)"
+          "details": "Parsed metrics from public HTML (subs=631, last_post=2026-12-09T21:47:15.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T02:38:21.000Z"
+          "details": "Last post detected at 2026-12-09T21:47:15.000Z"
         }
       ],
       "metrics": {
         "subscribers": 631,
-        "last_post_at": "2026-12-07T02:38:21.000Z",
-        "last_post_age_hours": 27
+        "last_post_at": "2026-12-09T21:47:15.000Z",
+        "last_post_age_hours": 8.9
       }
     },
     {
       "source_id": "tg-surabayamengaji",
-      "last_checked_at": "2026-12-08T05:39:27.589Z",
+      "last_checked_at": "2026-12-10T06:40:03.250Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -2353,23 +2353,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=8640, last_post=2026-12-08T05:19:35.000Z)"
+          "details": "Parsed metrics from public HTML (subs=8640, last_post=2026-12-10T06:08:05.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T05:19:35.000Z"
+          "details": "Last post detected at 2026-12-10T06:08:05.000Z"
         }
       ],
       "metrics": {
         "subscribers": 8640,
-        "last_post_at": "2026-12-08T05:19:35.000Z",
-        "last_post_age_hours": 0.3
+        "last_post_at": "2026-12-10T06:08:05.000Z",
+        "last_post_age_hours": 0.5
       }
     },
     {
       "source_id": "tg-tunanetraindonesiamengaji",
-      "last_checked_at": "2026-12-08T05:39:33.233Z",
+      "last_checked_at": "2026-12-10T06:40:08.893Z",
       "platform": "tg",
       "status": "blocked",
       "confidence_score": 0.65,
@@ -2382,7 +2382,7 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=466, last_post=n/a)"
+          "details": "Parsed metrics from public HTML (subs=465, last_post=n/a)"
         },
         {
           "name": "freshness",
@@ -2391,14 +2391,14 @@
         }
       ],
       "metrics": {
-        "subscribers": 466,
+        "subscribers": 465,
         "last_post_at": null,
         "last_post_age_hours": null
       }
     },
     {
       "source_id": "tg-ustadnizarsaadjabal",
-      "last_checked_at": "2026-12-08T05:39:39.161Z",
+      "last_checked_at": "2026-12-10T06:40:14.818Z",
       "platform": "tg",
       "status": "dead",
       "confidence_score": 0.65,
@@ -2411,7 +2411,7 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=638, last_post=2026-08-11T02:47:53.000Z)"
+          "details": "Parsed metrics from public HTML (subs=637, last_post=2026-08-11T02:47:53.000Z)"
         },
         {
           "name": "freshness",
@@ -2420,14 +2420,14 @@
         }
       ],
       "metrics": {
-        "subscribers": 638,
+        "subscribers": 637,
         "last_post_at": "2026-08-11T02:47:53.000Z",
-        "last_post_age_hours": 2858.9
+        "last_post_age_hours": 2907.9
       }
     },
     {
       "source_id": "tg-ustadzabdullahzaen",
-      "last_checked_at": "2026-12-08T05:39:44.830Z",
+      "last_checked_at": "2026-12-10T06:40:20.471Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -2440,23 +2440,23 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=9870, last_post=2026-12-07T12:04:36.000Z)"
+          "details": "Parsed metrics from public HTML (subs=9860, last_post=2026-12-09T08:04:54.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-07T12:04:36.000Z"
+          "details": "Last post detected at 2026-12-09T08:04:54.000Z"
         }
       ],
       "metrics": {
-        "subscribers": 9870,
-        "last_post_at": "2026-12-07T12:04:36.000Z",
-        "last_post_age_hours": 17.6
+        "subscribers": 9860,
+        "last_post_at": "2026-12-09T08:04:54.000Z",
+        "last_post_age_hours": 22.6
       }
     },
     {
       "source_id": "tg-ustadziqbalgunawan",
-      "last_checked_at": "2026-12-08T05:39:50.426Z",
+      "last_checked_at": "2026-12-10T06:40:26.064Z",
       "platform": "tg",
       "status": "stale",
       "confidence_score": 0.82,
@@ -2480,12 +2480,12 @@
       "metrics": {
         "subscribers": 172,
         "last_post_at": "2026-11-30T10:37:55.000Z",
-        "last_post_age_hours": 187
+        "last_post_age_hours": 236
       }
     },
     {
       "source_id": "tg-wlingimengaji",
-      "last_checked_at": "2026-12-08T05:39:56.169Z",
+      "last_checked_at": "2026-12-10T06:40:31.744Z",
       "platform": "tg",
       "status": "active",
       "confidence_score": 1,
@@ -2498,26 +2498,26 @@
         {
           "name": "content_parse",
           "ok": true,
-          "details": "Parsed metrics from public HTML (subs=1180, last_post=2026-12-08T03:21:30.000Z)"
+          "details": "Parsed metrics from public HTML (subs=1180, last_post=2026-12-09T13:11:32.000Z)"
         },
         {
           "name": "freshness",
           "ok": true,
-          "details": "Last post detected at 2026-12-08T03:21:30.000Z"
+          "details": "Last post detected at 2026-12-09T13:11:32.000Z"
         }
       ],
       "metrics": {
         "subscribers": 1180,
-        "last_post_at": "2026-12-08T03:21:30.000Z",
-        "last_post_age_hours": 2.3
+        "last_post_at": "2026-12-09T13:11:32.000Z",
+        "last_post_age_hours": 17.5
       }
     },
     {
       "source_id": "tg-ypia-academy",
-      "last_checked_at": "2026-12-08T05:40:01.800Z",
+      "last_checked_at": "2026-12-10T06:40:37.389Z",
       "platform": "tg",
       "status": "active",
-      "confidence_score": 1,
+      "confidence_score": 0.93,
       "checks": [
         {
           "name": "http_fetch",
@@ -2538,12 +2538,12 @@
       "metrics": {
         "subscribers": 1110,
         "last_post_at": "2026-12-07T02:21:33.000Z",
-        "last_post_age_hours": 27.3
+        "last_post_age_hours": 76.3
       }
     },
     {
       "source_id": "web-portalkajian",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "web",
       "status": "unmonitored",
       "confidence_score": null,
@@ -2558,7 +2558,7 @@
     },
     {
       "source_id": "web-jadwalkajian-com",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "web",
       "status": "unmonitored",
       "confidence_score": null,
@@ -2573,7 +2573,7 @@
     },
     {
       "source_id": "web-forumkajian",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "web",
       "status": "unmonitored",
       "confidence_score": null,
@@ -2588,7 +2588,7 @@
     },
     {
       "source_id": "web-cintasedekah",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "web",
       "status": "unmonitored",
       "confidence_score": null,
@@ -2603,7 +2603,7 @@
     },
     {
       "source_id": "web-hsi",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "web",
       "status": "unmonitored",
       "confidence_score": null,
@@ -2618,7 +2618,7 @@
     },
     {
       "source_id": "ig-hsi-abdullahroy",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "ig",
       "status": "unmonitored",
       "confidence_score": null,
@@ -2633,7 +2633,7 @@
     },
     {
       "source_id": "ig-hsiberbagi",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "ig",
       "status": "unmonitored",
       "confidence_score": null,
@@ -2648,7 +2648,7 @@
     },
     {
       "source_id": "ig-bmthsi",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "ig",
       "status": "unmonitored",
       "confidence_score": null,
@@ -2663,7 +2663,7 @@
     },
     {
       "source_id": "ig-majalahhsi",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "ig",
       "status": "unmonitored",
       "confidence_score": null,
@@ -2678,7 +2678,7 @@
     },
     {
       "source_id": "ig-hsikibar",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "ig",
       "status": "unmonitored",
       "confidence_score": null,
@@ -2693,7 +2693,7 @@
     },
     {
       "source_id": "tg-sijadwalkajian-yogyakarta",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "tg",
       "status": "unmonitored",
       "confidence_score": null,
@@ -2708,7 +2708,7 @@
     },
     {
       "source_id": "tg-sijadwalkajian-cimahi",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "tg",
       "status": "unmonitored",
       "confidence_score": null,
@@ -2723,7 +2723,7 @@
     },
     {
       "source_id": "tg-sijadwalkajian-bandung",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "tg",
       "status": "unmonitored",
       "confidence_score": null,
@@ -2738,7 +2738,7 @@
     },
     {
       "source_id": "tg-sijadwalkajian-kuningan",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "tg",
       "status": "unmonitored",
       "confidence_score": null,
@@ -2753,7 +2753,7 @@
     },
     {
       "source_id": "tg-sijadwalkajian-depok",
-      "last_checked_at": "2026-12-08T05:31:53.025Z",
+      "last_checked_at": "2026-12-10T06:32:28.569Z",
       "platform": "tg",
       "status": "unmonitored",
       "confidence_score": null,
